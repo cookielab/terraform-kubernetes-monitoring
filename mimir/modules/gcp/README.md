@@ -17,7 +17,7 @@
 | Name | Source | Version |
 |------|--------|---------|
 | <a name="module_mimir"></a> [mimir](#module\_mimir) | ../shared | n/a |
-| <a name="module_mimir_gcs"></a> [mimir\_gcs](#module\_mimir\_gcs) | terraform-google-modules/cloud-storage/google | 12.3.0 |
+| <a name="module_mimir_gcs"></a> [mimir\_gcs](#module\_mimir\_gcs) | terraform-google-modules/cloud-storage/google | 12.4.1 |
 
 ## Resources
 

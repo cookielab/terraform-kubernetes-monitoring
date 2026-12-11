@@ -17,7 +17,7 @@
 | Name | Source | Version |
 |------|--------|---------|
 | <a name="module_tempo"></a> [tempo](#module\_tempo) | ../shared | n/a |
-| <a name="module_tempo_gcs"></a> [tempo\_gcs](#module\_tempo\_gcs) | terraform-google-modules/cloud-storage/google | 12.3.0 |
+| <a name="module_tempo_gcs"></a> [tempo\_gcs](#module\_tempo\_gcs) | terraform-google-modules/cloud-storage/google | 12.4.1 |
 
 ## Resources
 
